@@ -67,3 +67,25 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# PlatformIO build files
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# ESP-IDF specific files
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# Credentials and secrets
+*secret*
+*credential*
+*.env
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx

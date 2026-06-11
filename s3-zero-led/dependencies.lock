@@ -1,0 +1,15 @@
+dependencies:
+  espressif/led_strip:
+    component_hash: 28c6509a727ef74925b372ed404772aeedf11cce10b78c3f69b3c66799095e2d
+    source:
+      service_url: https://api.components.espressif.com/
+      type: service
+    version: 2.5.5
+  idf:
+    component_hash: null
+    source:
+      type: idf
+    version: 5.0.0
+manifest_hash: aaca2634e47b141dfe89d8b698099cd7e2ad1fb03c0d6ad4b7040bd80c5e02eb
+target: esp32s3
+version: 1.0.0
